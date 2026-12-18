@@ -1,6 +1,6 @@
 # 최신 무료 경품 이벤트 목록 (2026-12-18 기준)
 
-총 234건 (개인정보 및 응모 이력 제외, 마감 전 및 확인 중인 건 포함)
+총 242건 (개인정보 및 응모 이력 제외, 마감 전 및 확인 중인 건 포함)
 
 | 기관명 | 이벤트명 | 경품 | 마감/발표 정보 | 링크 |
 | --- | --- | --- | --- | --- |
@@ -238,3 +238,12 @@
 | 제주특별자치도개발공사 | 삼다소담 웹진 vol.73 구독 이벤트 | 네이버페이 5만원(1)·3만원(2)·3천원(10) | 2026-12-18 마감 · 74호 공지 | https://docs.google.com/forms/d/e/1FAIpQLScBOqnf3_QVhTB2RW36tQBqfKd-B5JpHhim1wuhuO6pfYnFVQ/viewform |
 | 서울청년센터 광진 | 2026년 하반기 수요조사 | GS25 모바일 상품권 3,000원 (300명) | 2026-12-20 마감 | https://docs.google.com/forms/d/e/1FAIpQLSdw1MO8UU1xZbDE5AbsFvyz7ybyQtkCpvOvVpexszvQLqPmBQ/viewform |
 | 한국고전번역원 | 2026 한국고전번역원 유튜브 만족도 조사 | 커피 기프티콘 (50명) | 2026-12-18 마감 | https://forms.gle/QpDqEiyBWgDegutK8 |
+
+| 한국철도공사(코레일) | 2026 코레일 베스트 서비스 국민투표 | 아메리카노 기프티콘 (500명) | 2026-12-31 14:00 | https://form.naver.com/response/1sMoU0ZbSt3 |
+| 한국영유아보육·교육진흥원 | 2024년 개정 어린이집 평가제에 관한 2026년 대국민 의견조사 | 스타벅스 아메리카노 (300명) | 2026-12-22 | https://rs2.gallup.co.kr/webApp/response/ResponseAutoStart.asp?p_vr_no=312A48A422&p_rspns_mthd=W |
+| 한국소비자원 | 2026년 KCA 혁신과제 국민체감도 조사 | 디지털 온누리상품권 2만원권 (60명) | 2026-12-23 | https://form.naver.com/response/78Jo0sCkMwQ |
+| 한국소비자원 | 2026년 KCA 국정과제 국민체감도 설문조사 | 디지털 온누리상품권 2만원권 (50명) | 2026-12-23 | https://form.naver.com/response/IT7o18tHJUg |
+| 한국건강가정진흥원 | 2026 온라인 홍보 채널 만족도 조사 | 컴포즈커피 5,000원 (60명) | 2026-12-21 12:00 | https://docs.google.com/forms/d/e/1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ/viewform |
+| 대전교통공사 | 홈페이지 AI 챗봇 시범운영 이벤트 | 커피 기프티콘 (50명) | 2026-12-23 | https://www.djtc.kr/chatbot/ |
+| NH농협카드 | NH pay ACTION X 박지훈 CATCH 퀴즈 | iPhone DUO·닌텐도 스위치2 등 (23명) | 2026-12-31 | https://nhpay-action.kr/ |
+| 대전 대덕구 | 2027년 대덕구 평생학습관 야간·주말 및 어린이·청소년 강좌 실수요 조사 | 모바일 기프티콘 (100명) | 2027-01-29 | https://form.naver.com/response/2WpiSan7Ndj |

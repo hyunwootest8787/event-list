@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T08:50:00+09:00",
-  "count": 234,
+  "updated_at": "2026-12-18 13:33 KST",
+  "count": 242,
   "events": [
     {
       "org": "남양주시",
@@ -1639,6 +1639,62 @@
       "prize": "커피 기프티콘 (50명)",
       "deadline_info": "2026-12-18 마감",
       "link": "https://forms.gle/QpDqEiyBWgDegutK8"
+    },
+    {
+      "organization": "한국철도공사(코레일)",
+      "title": "2026 코레일 베스트 서비스 국민투표",
+      "prize": "아메리카노 기프티콘 (500명)",
+      "deadline": "2026-12-31 14:00",
+      "link": "https://form.naver.com/response/1sMoU0ZbSt3"
+    },
+    {
+      "organization": "한국영유아보육·교육진흥원",
+      "title": "2024년 개정 어린이집 평가제에 관한 2026년 대국민 의견조사",
+      "prize": "스타벅스 아메리카노 (300명)",
+      "deadline": "2026-12-22",
+      "link": "https://rs2.gallup.co.kr/webApp/response/ResponseAutoStart.asp?p_vr_no=312A48A422&p_rspns_mthd=W"
+    },
+    {
+      "organization": "한국소비자원",
+      "title": "2026년 KCA 혁신과제 국민체감도 조사",
+      "prize": "디지털 온누리상품권 2만원권 (60명)",
+      "deadline": "2026-12-23",
+      "link": "https://form.naver.com/response/78Jo0sCkMwQ"
+    },
+    {
+      "organization": "한국소비자원",
+      "title": "2026년 KCA 국정과제 국민체감도 설문조사",
+      "prize": "디지털 온누리상품권 2만원권 (50명)",
+      "deadline": "2026-12-23",
+      "link": "https://form.naver.com/response/IT7o18tHJUg"
+    },
+    {
+      "organization": "한국건강가정진흥원",
+      "title": "2026 온라인 홍보 채널 만족도 조사",
+      "prize": "컴포즈커피 5,000원 (60명)",
+      "deadline": "2026-12-21 12:00",
+      "link": "https://docs.google.com/forms/d/e/1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ/viewform"
+    },
+    {
+      "organization": "대전교통공사",
+      "title": "홈페이지 AI 챗봇 시범운영 이벤트",
+      "prize": "커피 기프티콘 (50명)",
+      "deadline": "2026-12-23",
+      "link": "https://www.djtc.kr/chatbot/"
+    },
+    {
+      "organization": "NH농협카드",
+      "title": "NH pay ACTION X 박지훈 CATCH 퀴즈",
+      "prize": "iPhone DUO·닌텐도 스위치2 등 (23명)",
+      "deadline": "2026-12-31",
+      "link": "https://nhpay-action.kr/"
+    },
+    {
+      "organization": "대전 대덕구",
+      "title": "2027년 대덕구 평생학습관 야간·주말 및 어린이·청소년 강좌 실수요 조사",
+      "prize": "모바일 기프티콘 (100명)",
+      "deadline": "2027-01-29",
+      "link": "https://form.naver.com/response/2WpiSan7Ndj"
     }
   ]
 }

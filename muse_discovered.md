@@ -127,3 +127,66 @@
 | 부산디지털대학교 | 2026학년도 BDU 재학생 교육 만족도 조사 | 모바일상품권 추첨(금액·인원 미표기) | 2026-12-31 / 발표 미표기 | https://www.bdu.ac.kr/bduhome/sub03_06_03_01.do?mode=view&articleNo=70390 | 재학생 1~3학년 대상, 구글폼 로그인 없이 열림 |
 | 국립창원대학교 인권센터 | 2026학년도 대학원생 인권 실태조사 | 모바일 기프티콘(인원은 공지 200명과 폼 소개 20명으로 상충) | 2027-01-03 / 발표 미표기 | https://www.changwon.ac.kr/humanrights/na/ntt/selectNttInfo.do?nttSn=1449702&mi=8463 | 대학원 재학생 대상, 구글폼 로그인 없이 열림 |
 | 보건복지부·한국건강증진개발원 | ‘금연구독 플러스(PLUS)’ 캠페인 — 나만의 금연구독 플러스 찾기 | 이동형 스마트 텔레비전, 영화 관람권 등(인원 미표시) | 2027-01-08 / 2027-01-29 | https://nodam.kr/plus/ | 간단한 질문 후 이름·연락처 등록으로 응모, 로그인 안내 없음, 인스타 태그 게시는 선택, 공식 안내 https://www.mohw.go.kr/gallery.es?act=view&bid=0015&list_no=380703&mid=a10314000000 |
+
+## 2026-12-18 12:00 추가 (58건)
+
+| 기관/주최명 | 이벤트명 | 경품(인원) | 마감일/발표일 | 응모 링크 | 비고 |
+|---|---|---|---|---|---|
+| 대구광역시 중구청 | 메리 구독마스 유튜브 구독 이벤트 | 투썸플레이스 1만원권(50명) | 2026-12-18 / 2026-12-21 | https://www.instagram.com/p/Dgyi01eTJc-/ | 오늘 마감, 공식 유튜브 구독+최근 영상 소원 댓글+캡처 후 네이버폼 제출(폼 URL은 게시물·프로필 확인) |
+| 숭실사이버대학교(@soongsil1997) | 신설 학과 댓글 퀴즈 EVENT | 아메리카노 모바일 쿠폰(30명) | 2026-12-18 / DM 개별 안내 | https://www.instagram.com/p/DhALchbP-_s/ | 오늘 마감, 팔로우+정답 댓글 필수, 정답 산업보건위생공학과 |
+| 창신대학교 | 2026학년도 교육수요자만족도조사 | CU 기프티콘 4,000원 발송(인원 미표기) | 2026-12-18 / 발표 미표기 | https://www.cs.ac.kr/post/14591 | 오늘 마감, 재학생·졸업생·교직원·산업체 대상(경품은 재학생), 공지에 별도 설문 링크 표기 없음 |
+| 김포시(김포마루) | 김포마루 12월호 EVENT 2 이달의 모의고사 | 모바일 상품권 1만원 상당(10명) | 2026-12-18 / 김포마루 1월호 | https://gimpomaru.gimpo.go.kr/sub_read_amp.html?uid=1610 | 오늘 마감, 웹진 독자 퀴즈 QR 네이버폼 제출, 정답 ③ 시민위원회 / ④ 대명항(힌트·선택지 기준 추정) |
+| 하트릿(@heartlit_pin) | 크리스마스 팔로우 이벤트 | 크리스마스 시즌 제품 랜덤 2종(5명) | 2026-12-19 / 2026-12-20 | https://www.instagram.com/p/DhCiVvIyLwc/ | 팔로우+좋아요+소원 댓글 필수, 태그·공유 선택 |
+| 에포크메종(@epoque_maison) | CHRISTMAS GIFT EVENT | 쇼핑 적립금 100,000원(3명) | 2026-12-19 / 2026-12-21 | https://www.instagram.com/p/DhAnl9DR_o0/ | 팔로우+좋아요+스토리 공유+친구 태그 댓글 필수 |
+| DB그룹 | DB그룹 12월 유튜브 이벤트(겨울 간식 투표) | 배달의민족 모바일 2만원권(1명), 투썸플레이스 떠먹는 티라미수(5명), 메가MGC커피 HOT아메리카노(10명) | 2026-12-19 / 2026-12-22 | https://www.youtube.com/watch?v=r2fgqzLoU3E | 유튜브 구독 필수, 네이버폼(https://naver.me/FXnB9sQA) 투표 제출, 캡처 요구 없음 |
+| 경상남도교육청 | SNS 게시글 속 키워드를 찾아라 이벤트 | 네이버페이 1만원권(240명, 인스타·페이스북 각 120명) | 2026-12-20 / 2026-12-23 | https://www.instagram.com/p/DgoMqnwj4yd/ | 정답 「경남교육」, 팔로우+게시물 10개 좋아요·댓글+캡처 구글폼 제출(캡처 업로드용) |
+| 한국교통안전공단 | 2026 SNS 만족도 조사 이벤트 | 컴포즈커피 아메리카노 기프티콘(200명) | 2026-12-20 / 2026-12-30 개별 안내 | https://www.instagram.com/p/DgbN4vihy8p/ | 공식 SNS 팔로우+QR 설문 응답+팔로우 인증 제출 필수 |
+| 질켄 Zylkene Korea(@zylkene_kr) | FIND ZYLKENE! 크리스마스 퀴즈 이벤트 | 투썸 오벌 티라미수 쁘띠(10명) | 2026-12-20 / 2026-12-21 | https://www.instagram.com/p/Dg_evNijINO/ | 팔로우+좋아요+정답 댓글 필수, 정답은 게시물 이미지 확인 필요 |
+| 농림수산식품교육문화정보원 EPIS LAB(@epis.lab) | 2026 EPIS LAB 만족도 조사 | 네이버페이 1,000원권(300명), 파리바게뜨 위싱트리 케이크(5명) | 2026-12-20 / 2026-12-23 발송 예정 | https://www.instagram.com/p/Dg69oFRPXDU/ | 프로필 설문 링크(네이버폼) 참여, 팔로우·댓글은 응원 요청 수준 |
+| CUTZ 컷즈(@cutz.kr) | YEAR-END GIFT EVENT | 원하는 니트 1벌(5명), 코튼 키링 숄더백(5명), 머플러·비니 세트(5명) | 2026-12-20 / 2026-12-21 | https://www.instagram.com/reel/Dg7OQP0TUM6/ | 팔로우+원하는 니트·컬러 댓글 필수, 홈페이지 회원가입은 선택 |
+| BtheB 비더비(@btheb_official) | 뷰티박스 댓글 이벤트 | B the B 뷰티박스(10명) | 2026-12-20 / 2026-12-22 | https://www.instagram.com/p/Dg9bS6bu9od/ | 응원·소원 댓글+인플루언서 계정 태그 필수, 팔로우 표기 없음 |
+| 봄날엔(@bomnaln_official) | 크리스마스 초코력 충전 이벤트 | 초코초꾸떡·초코퐁당 초코초꾸떡 각 2box(10명) | 2026-12-20 / 2026-12-21 | https://www.instagram.com/p/DhCzffyhwbw/ | 댓글에 초콜릿 이모지, 팔로우 표기 없음 |
+| 연구개발특구진흥재단 | 2026 우수기업 인터뷰 EP.3 블루타일랩 시청 & 응원 댓글 이벤트 | 맘스터치 간장마늘 빅싸이순살(15명) | 2026-12-20 / 2026-12-23 | https://www.youtube.com/watch?v=i6eWyXK21sk | 유튜브 구독+응원 댓글+인증샷 캡처 구글폼(https://forms.gle/1YEzTuftyLtQGEhp8) 제출(캡처 업로드용) |
+| 인구업다 | 구독업다? 구독업(up)다! 구독·응원 댓글 이벤트 | 온라인 모바일 상품권 1만원(10명) | 2026-12-20 / 2026-12-22 예정 | https://www.youtube.com/shorts/KdPBSLQJfBA | 유튜브 구독+응원 댓글+구독 인증 캡처 네이버폼(https://naver.me/xxovKRKa) 제출 |
+| 인하대학교 국제처 | 국제학생 대학생활 만족도 조사 | 커피 쿠폰 5,000원 상당(100명) | 2026-12-20 23:59 / 발표 미표기 | https://www.inha.ac.kr/kr/950/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa3IlMkY4JTJGNDY0NjUlMkZhcnRjbFZpZXcuZG8lM0Y%3D | 본교 국제학생만, 공지 내 설문 링크 방식 |
+| 한성대학교 | 2026-2학기 교양과목 수강생 대상 역량 측정 사후 설문조사 | 소정의 기념품(30명)+비교과 5포인트 | 2026-12-20 / 발표 미표기 | https://hsportal.hansung.ac.kr/ko/module/poll/guest_survey/90 | 교양 교과목 수강생(1학년) 대상 |
+| 경기도 | 경기주거복지포털 이용자 만족도 조사 | 투썸플레이스 1만원권 모바일쿠폰(65명) | 2026-12-21 18:00 / 2026-12-23 | https://housing.gg.go.kr/board/20041300000001/SYS261208-15497669/view?bbsId=SYS200413-00000001 | 공식 페이지에서 구글폼 연결, 포털 이용자 누구나 |
+| 국가유산청 궁능유적본부 | 관람객 2천만 명 달성 축하 댓글 이벤트 | 모바일 교환권(20명) | 2026-12-21 / 12월 중 DM 개별 연락 | https://www.instagram.com/p/Dg6yC3IKLYQ/ | 축하 댓글 응모 |
+| 인천광역시의회 행정안전위원회 | 의정영상 댓글 이벤트 「평범한 하루는 어떻게 지켜질까요?」 | 다이소 모바일금액권 1만원(3명), 메가커피 HOT 아메리카노(20명) | 2026-12-21 / 2026-12-23 | https://www.youtube.com/watch?v=HjIkzDzFFtM | 유튜브 구독+좋아요+퀴즈 정답 댓글 후 구글폼(https://forms.gle/6ebzvbNTSvkSKmLaA), 정답은 영상 확인 필요 |
+| 인천광역시의회 문화복지위원회 | 의정영상 댓글 이벤트 「우리는 어떤 도시에서 살고 싶을까요?」 | 네이버페이 포인트 1만원(3명), 메가커피 HOT 아메리카노(20명) | 2026-12-21 / 2026-12-23 | https://www.youtube.com/watch?v=GxQlXTCjfAg | 유튜브 구독+좋아요+퀴즈 정답 댓글 후 구글폼(https://forms.gle/yWMCz6V8PFbk4v4w9), 정답은 영상 확인 필요 |
+| 인천광역시의회 산업경제위원회 | 의정영상 댓글 이벤트 「인천의 성장은 어디에서 시작될까요?」 | CU 모바일상품권 1만원(3명), 메가커피 HOT 아메리카노(20명) | 2026-12-21 / 2026-12-23 | https://www.youtube.com/watch?v=Q9rFIfzfOpU | 유튜브 구독+좋아요+퀴즈 정답 댓글 후 구글폼(https://forms.gle/DpZLstYjjvnrUKSx9), 정답은 영상 확인 필요 |
+| 인천광역시의회 도시건설위원회 | 의정영상 댓글 이벤트 「우리가 살아갈 인천은 어떤 모습이어야 할까요?」 | 맘스터치 모바일금액권 1만원(3명), 메가커피 HOT 아메리카노(20명) | 2026-12-21 / 2026-12-23 | https://www.youtube.com/watch?v=MN7auLcJBds | 유튜브 구독+좋아요+퀴즈 정답 댓글 후 구글폼(https://forms.gle/45TouKuznKf6U3tG8), 정답은 영상 확인 필요 |
+| 인천광역시의회 교육위원회 | 의정영상 댓글 이벤트 「한 아이의 오늘은 어떤 내일이 될까요?」 | 크리스피크림 도넛 오리지널글레이즈드 세트(3명), 메가커피 HOT 아메리카노(20명) | 2026-12-21 / 2026-12-23 | https://www.youtube.com/watch?v=tU3swmm48Og | 유튜브 구독+좋아요+퀴즈 정답 댓글 후 구글폼(https://forms.gle/duw8SQAJdmCHdxLMA), 정답은 영상 확인 필요 |
+| kt M모바일(@kt_m_mobile) | 크리스마스 팔로우 이벤트 | 네이버페이 포인트 5,000원(500명) | 2026-12-21 / 2026-12-24 | https://www.instagram.com/p/Dg6OSUrjTfc/ | 신규 팔로우+12월 게시글 좋아요·댓글+프로필 링크 네이버폼 제출 필수 |
+| 민주평화통일자문회의(@puac_korea) | 빈칸 채우기 이벤트 | 메가커피 5,000원권(20명) | 2026-12-21 / 2026-12-24 | https://www.instagram.com/p/Dg8zGGpkRfJ/ | 팔로우+빈칸 정답 댓글 필수, 정답은 게시물 이미지 확인 필요 |
+| 한국서부발전(@iam_kowepo) | 인스타그램 팔로우 이벤트 | 네이버페이 1만원권(30명) | 2026-12-21 / 2026-12-24 | https://www.instagram.com/p/Dg6RD_GuB2k/ | 팔로우+좋아요+감상평 댓글+하이라이트 구글폼 인증 제출 필수 |
+| 플로피 FLOPY(@flopy.seoul) | 연말 선물 세트 이벤트 | 선택한 선물 세트 A/B/C 중 1종(10명) | 2026-12-21 자정 / 2026-12-22 | https://www.instagram.com/p/Dg_zMauGPws/ | 좋아요+팔로우+받고 싶은 세트 알파벳 댓글 필수, 비공개 계정 제외 |
+| 신용보증재단중앙회 | SNS 만족도조사 이벤트 | 네이버페이 포인트 10,000원(500명) | 2026-12-22 / 조사 종료 후 개별 문자 안내 | https://www.instagram.com/p/Dg9QhcxC6JU/ | 유튜브·인스타 팔로우+설문+팔로우 인증 캡처 제출, 설문폼은 게시물 확인 |
+| 슈퍼투데이(@suto.co.kr) | 팔로우 이벤트 | 네이버페이 5,000원(10명) | 2026-12-22 / 2026-12-23 | https://www.instagram.com/p/Dg_REBGk7gP/ | 팔로우+'슈퍼투데이'가 들어간 댓글 필수 |
+| 광진구시설관리공단(@gwangjinfmc) | 뉴미디어 팔로우&구독 이벤트 | 커피쿠폰(인스타·유튜브 각 70명 표기) | 2026-12-22 / 발표일 미표기 | https://www.instagram.com/p/Dg_RF2PnwOE/ | 인스타 팔로우+유튜브 구독+인증샷 캡처 네이버폼 제출 필수 |
+| 토스(@toss.im) | 올해의 나에게 건네는 칭찬 한마디 이벤트 | 배스킨라빈스 3만원 브랜드콘(20명) | 2026-12-22 / 2026-12-23 | https://www.instagram.com/p/DhAO5DNn9By/ | 팔로우+칭찬 댓글 필수, 만 19세 이상 |
+| 폴더 Folder Korea(@folder_korea) | 제주 탑동점 GRAND OPEN 기념 댓글 EVENT | 폴더&ABC마트 기프트카드 5만원권(10명) | 2026-12-22 23:59 / 2026-12-29 | https://www.instagram.com/p/Dg_lqFHj0zg/ | 팔로우+사고 싶은 신발 브랜드 댓글 필수, 비공개 계정 제외 |
+| 아주대학교 생활관 | 2026학년도 2학기 생활관 RC프로그램 설문조사 | CU 5천원 기프티콘(40명) | 2026-12-22 / 2027-01-08까지 개별연락 | https://docs.google.com/forms/d/e/1FAIpQLSe-Vbb7AVAYOD4Sjgh2UFdUrTVzACBkgl_OBzsVlY_wR_nx7Q/viewform?usp=header | 생활관 사생 대상, 기존 생활관 만족도 설문과 별개, 구글폼 로그인 없이 열림 |
+| 안산도시공사 | 안산 눈썰매장 개장 기념 QUIZ 이벤트 | 모바일 커피 쿠폰(500명) | 2026-12-23 / 2026-12-24 개별 안내 | https://blog.naver.com/ecocityansan/224515855100 | 정답 ③ 주말·공휴일, 공식 SNS 1곳 이상 구독+네이버폼에 정답·구독 인증사진 제출 |
+| KAIST | 고요 속의 랩실(Lab in Silence) 댓글 이벤트 | 배스킨라빈스 싱글킹 아이스크림 기프티콘(10명) | 2026-12-23 / 2026-12-24 | https://www.youtube.com/watch?v=3SgeqRfd1Rk | 유튜브 구독+좋아요+감상 댓글 필수, 캡처·폼 요구 없음 |
+| 크로커다일 인터내셔널(@crocodile_kr) | 크리스마스 소원 댓글 이벤트 | 커피 기프티콘(5명) | 2026-12-23 / 2026-12-30 예정 | https://www.instagram.com/reel/DhABFg4DRwX/ | 팔로우+좋아요+크리스마스 소원 댓글 필수 |
+| 체리셔스(@chericious_official) | 팔로우 이벤트 | 모이스쳐 쉴드 인샤워 트리트먼트 크림(3명) | 2026-12-23 / 2026-12-29 | https://www.instagram.com/p/DhB8rCVRYxn/ | 팔로우+스토리 공유(계정 태그)+참여 완료·사용 이유 댓글 필수 |
+| 어글리쉐도우(@uglyshadow_official) | CHRISTMAS WISHLIST 이벤트 | 댓글로 남긴 위시리스트 제품(3명) | 2026-12-23 23:59 / 2026-12-24 | https://www.instagram.com/p/DhC6dhgkxJW/ | 두 계정 팔로우+좋아요+스토리 공유+원하는 제품 댓글 필수 |
+| 그린하다(@jinsan_greenhada) | NEW YEAR EVENT 2027년 나의 초록빛 소망 | 커피 기프티콘 5,000원권(20명) | 2026-12-23 / 2026-12-28 | https://www.instagram.com/p/DhCI0HlmDvf/ | 팔로우+좋아요+새해 소망 댓글 필수 |
+| 용인시 | 조아용TV 유튜브 만족도 조사 이벤트 | GS25 상품권 30,000원 상당(20명) | 2026-12-24 / 2026-12-28 개별 연락 | https://tv.yongin.go.kr/vod_view.asp?code=etc&ccode=013006000000 | 조아용TV 구독+네이버폼 만족도 조사 |
+| 조선대학교 | 2026 외국인 유학생 교육만족도 조사 | 스타벅스 모바일 기프티콘(완료 시 증정, 인원·금액 미표기) | 2026-12-24 / 발표 미표기 | https://forms.gle/Fp4fTJT81G7P6Hsy5 | 본교 외국인 유학생만, 구글폼 로그인 없이 열림, 폼 영문 표기는 12월 25일 마감 |
+| 국립목포대학교 | 2026학년도 비교과 프로그램 참여학생 만족도 및 요구조사 | 기프티콘(300명, 종류·금액 미표기) | 2026-12-24 / 발표 미표기 | https://moaform.com/q/yoVFjT | 학부 재학생 중 비교과 참여학생 대상 |
+| 청양군(@cheongyang.official) | 12월 연말 댓글 EVENT | 커피 기프티콘(5명) | 2026-12-24 / 2026-12-25 | https://www.instagram.com/p/DhAC9IFBIa4/ | 팔로우+고마운 마음 댓글 필수, 친구 태그 선택 |
+| 디오프러스(@deoproce.official) | 크리스마스 이벤트 | 케이크 교환권+메타PDRN 시딩키트(1명), H&B 스토어 상품권 3만원권+시딩키트(3명), 메타 PDRN 앰플(10명) | 2026-12-25 / 개별 DM 안내 | https://www.instagram.com/p/DhC4RqePEAl/ | 팔로우+크리스마스 소원 댓글 필수, 비공개 계정 제한 |
+| 베베허그(@bebehug_official) | 크리스마스 댓글 이벤트 | 극세사 블랭킷 M(5명) | 2026-12-25 / 2026-12-30 | https://www.instagram.com/p/Dg_7ONhIcYz/ | 팔로우+산타/트리 이모지 댓글 필수 |
+| 이벤트월드(@eventworld_official) | 수요이벤트 소통왕 이벤트 2탄 | 파리바게트 케이크 모바일쿠폰(2명), 네이버페이 5천원권(5명), 메가커피 아메리카노 모바일쿠폰(33명) | 2026-12-27 / 2026-12-29 | https://www.instagram.com/p/DhCl8bjByAh/ | 팔로우+12월 게시글 1개 이상 관련 댓글 필수(이벤트 게시글 제외) |
+| 은평구청(@eunpyeonggu_official) | 인스타그램 감사 이벤트 | 네이버페이 10만원권(1명), 투썸플레이스 3만원권(3명), CU 모바일상품권 1만원권(50명) | 2026-12-27 / 2026-12-30 예정 | https://www.instagram.com/p/DhAIPLWkzs9/ | 팔로우+팔로우 화면 캡처 네이버폼 제출+댓글·친구 태그 필수 |
+| 대한민국 정부(@gov_korea) | 인스타그램 20만 팔로워 감사 댓글 이벤트 | 디지털 온누리상품권 5천원(200명) | 2026-12-27 / 2026-12-31 | https://www.instagram.com/p/Dg9o7qDh1f-/ | 도움받은 경험 댓글 필수, 팔로우 표기 없음 |
+| 마리끄(@marique_official) | HOLIDAY FOLLOW EVENT | 볼드라인 파자마 1벌(2명) | 2026-12-27 / 2026-12-29 | https://www.instagram.com/p/Dg65HQPIkdg/ | 팔로우+좋아요+스토리 공유+참여 완료 댓글 필수 |
+| 이순채 | Q가 없는 QnA 그리고 구독자 이벤트 | 이삭토스트 1만원 금액권(100명) | 2026-12-27 / 2026-12-28 | https://www.youtube.com/watch?v=r44nwfu18Nc | 유튜브 구독+자유 댓글 필수, 당첨 후 구글폼으로 발송 정보 제출 |
+| 이올리 E'OLI(@eoli.official) | 12월 31일 눈 예측 이벤트 | 눈 내리면 스타벅스 기프트카드 1만원(10명), 안 내리면 올리브영 기프트카드 1만원(10명) | 2026-12-29 / 2027-01-06 | https://www.instagram.com/p/DhErOWwBoLr/ | 팔로우+좋아요+예측 댓글('01' 또는 '02') 필수 |
+| 국가유산청 | SNS 구독자 설문조사 | 2027년 달력(700명) | 2026-12-31 / 발표일 미표기 | https://www.instagram.com/p/Dg6OTjNBtsV/ | SNS 구독자 대상, 설문 링크는 프로필 확인, 선착순 여부 재확인 필요 |
+| 부산문화포털 다봄(@busandabom) | 인스타그램 팔로우 이벤트 | 메가커피 아메리카노 쿠폰(300명) | 2026-12-31 / 2027-01-14 | https://www.instagram.com/p/Dg_4EhpOFZv/ | 팔로우+좋아요+팔로우 화면 캡처 네이버폼 제출 필수 |
+| 아주대학교 교육혁신팀 | 2026학년도 핵심역량 비교과프로그램 인식 및 요구조사 | 기프티콘(150명, 종류·금액 미표기) | 2026-12-31 / 발표 미표기 | https://docs.google.com/forms/d/e/1FAIpQLSdUTCTOgYe4bX_cidH3n6SCMpLRNSSTu4-4h3c2P78npcNmKQ/viewform?usp=header | 아주대 학부생(휴학생 포함) 대상, 구글폼 로그인 없이 열림 |
+| 한국전기연구원(@kokoma_keri) | 2027년 새해 소원 댓글 이벤트 | 교촌치킨+콜라 세트(5명), 컴포즈커피 아메리카노(30명) | 2027-01-05 / 2027-01-12 | https://www.instagram.com/p/Dg8zFFyDSKb/ | SNS 채널 2개 이상 구독+좋아요+소원 댓글+인증 캡처 네이버폼 제출 필수 |
+| 국립현대미술관 | 2026 나만의 전시 어워즈 | 다이소 모바일 금액권 3천원권(100명) | 2027-01-10 / 2027-01-13 개별연락 | https://naver.me/GIIkf5jK | 공식 페이지 응모 버튼→네이버폼, 로그인·SNS 요건 표기 없음 |

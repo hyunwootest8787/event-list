@@ -294,3 +294,22 @@
 290. **영화진흥위원회** | 12월 SNS 이벤트 2026년 올해의 영진위 | 투썸 아메리카노 L (20명) | 2026-12-21 마감 | https://form.naver.com/response/9czUxETS2LH
 291. **인천시사회서비스원** | 2027년, 기대할게! | 메가커피 5천원 (10명) | 2026-12-22 마감 | https://form.naver.com/response/JBpv0vlXvd6
 292. **광주광역시 북구** | 2026년도 광주특별시 북구 SNS채널 만족도 조사 | GS 상품권 1만원·5천원 (220명) | 2026-12-20 마감 | https://form.naver.com/response/4CHXW3cnCju
+
+## 2026-12-19 오후 추가 (14건)
+
+| 기관/주최 | 이벤트명 | 경품(인원) | 마감일/발표일 | 응모 링크 | 비고 |
+|---|---|---|---|---|---|
+| 유성구청소년수련관 | 방탈출제작소: 사라진 벼리를 찾아라! | 치킨 기프티콘 (추첨) | 2026-12-19 | https://docs.google.com/forms/d/e/1FAIpQLScDENoPranRgxn6efZ7pNFIXEUXURXWJcyIV9zfwiN3dWedVw/viewform | 무로그인 구글폼 |
+| 유성구청소년수련관 | 방탈출제작소: 코드번호 117 마지막 용기 | 치킨 기프티콘 (추첨) | 2026-12-19 | https://docs.google.com/forms/d/e/1FAIpQLSfwRacxmWV3Fc0TWm_ZWysdNcCMRjcCPyjchh4aUXOdmaB7Aw/viewform | 무로그인 구글폼 |
+| 유성구청소년수련관 | 방탈출제작소: 미션 임파서블! 예준이를 찾아라! | 치킨 기프티콘 (추첨) | 2026-12-19 | https://docs.google.com/forms/d/e/1FAIpQLSfXl4okpSFdyTkRIW9vmzEnJ-uAFwpnJgSGnjKmtaH4ztSocw/viewform | 무로그인 구글폼 |
+| 광주환경공단 | 웹진 함께 green 광주 고객 만족도 조사 | 모바일 커피쿠폰 (40명) | 2026-12-19 23:59 | https://docs.google.com/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA/viewform | 일반 구글폼 |
+| 대한체육회 | 2026 대한체육회TV 채널 만족도 조사 | 치킨(5명), 커피(10명) | 2026-12-20 23:59 | https://forms.gle/EpBw5iM7NJTMq1AS9 | 일반 구글폼 |
+| 용인시 청년e랑 | 신규 콘텐츠 수요조사 연말 이벤트 | 올리브영 1만원 (99명) | 2026-12-20 23:59 / 2026-12-21 | https://youth.yongin.go.kr/web/main/survey/24/new | 설문 완료 캡처 후 catchsecu 제출 |
+| 한국농어촌공사 | 2026 만족도 조사 | 추첨 경품 | 2026-12-20 23:59 | https://docs.google.com/forms/d/e/1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA/viewform | 일반 구글폼 |
+| 사천TV | 2026 사천에어쇼 유튜브 영상 댓글 EVENT | 피자(20명), 치킨(30명), 올리브영(50명), 네페(100명) | 2026-12-20 / 2026-12-23 | https://www.youtube.com/watch?v=IFup0WB7Mco | 유튜브 구독, 좋아요, 댓글 캡처 후 네이버폼 |
+| 국토연구원 | KRIHS 인터랙티브 리포트 활용 확대 설문조사 | 커피 기프티콘 (선착순 300명) | 2026-12-21 13:00 | https://moaform.com/q/PF0mcC | 모아폼 |
+| 친환경농산물자조금관리위원회 | 2026 하반기 친환경농업 만족도 설문조사 | 유기농 백미 1kg + 찰보리 500g (230명) | 2026-12-22 | https://docs.google.com/forms/d/e/1FAIpQLSe3Fgs2if48_7-s_5-eyyC0pBAfEWrOfhwn06wM7THNB0HytA/viewform | 일반 구글폼 |
+| 국민권익위원회 | 2026년도 국민참여 정책평가 1분과 | 추첨 경품 | 2026-12-24 | https://form.naver.com/response/CHcMVGldTnh | 일반 네이버폼 |
+| 국민권익위원회 | 2026년도 국민참여 정책평가 2분과 | 추첨 경품 | 2026-12-24 | https://form.naver.com/response/FoCbnOrNJnG | 일반 네이버폼 |
+| 레스틸렌 | 나답게 당당하게 레스틸렌 X 차주영 2차 | 그랜드하얏트 숙박권(1명), 할리스(100명) | 2026-12-27 / 2027-01-04 | https://dorestylane.com/gainyourconfidence/ | 네이버 검색 후 응모 |
+| SK브로드밴드 | B world 리뉴얼 기념 이벤트 | 맥북에어 M5(1명), 다이슨(2명), 네페 5만(30명), 배민 3만(73명) | 2026-12-31 / 2027-01 초 | https://www.bworld.co.kr/benefit/event/bworld-renewal-entry | 가입 무관 일반 웹 응모 |

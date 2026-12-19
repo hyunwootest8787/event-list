@@ -1,6 +1,6 @@
-# 최신 무료 경품 이벤트 목록 (2026-12-18 18:01 KST 기준)
+# 최신 무료 경품 이벤트 목록 (2026-12-19 09:10 KST 기준)
 
-총 275건 (마감 전 일반 응모 가능 기준, 개인정보 및 응모 이력 제외)
+총 292건 (마감 전 일반 응모 가능 기준, 개인정보 및 응모 이력 제외)
 
 1. **남양주시** |  | 네이버페이 5,000원 (40명) |  | 
 2. **경기아트센터** |  | 굽네치킨 2만원(5명)·메가커피(195명) |  | 
@@ -277,3 +277,20 @@
 273. **해태제과** | 오후의 쿠키(버터링, 사브레) 사연공모 | 과자 선물 등 | 2026-12-31 | https://form.naver.com/response/3ZsjIwArV5r
 274. **외교부** | 2026년 외교부 공공데이터 대국민 수요조사 | 경품 추첨 | 2026-12-31 | https://docs.google.com/forms/d/e/1FAIpQLScQ2TeN1-daJUhCVi9Ss4c9gDHqPTRHJ9nSBr27vkIeovv18g/viewform
 275. **보건복지부 한국건강증진개발원** | 제16차 미래 건강전략 포럼 사전등록 | 경품 추첨 | 2026-12-22 14:00 | https://answer.moaform.com/answers/MPx30D
+276. **재정경제부** | 양극화 완화 정책제안 공모 | 문화상품권 2만원 상당 (200명) | 2026-12-31 마감 | https://form.naver.com/response/Gd9NxO7tNxg
+277. **인천광역시의회** | 166호 독자 이벤트: 의회 속 숨은 공간 찾기 | 커피 기프티콘 (6명) | 2027-01-30 마감 | https://www.icouncil.go.kr/quiz/quizEntryRegForm.do?quiz_seq=80
+278. **순천시** | 2026년 순천소식지 만족도 설문조사 | 모바일 기프티콘 1만원 (50명) | 2026-12-31 마감 | https://form.naver.com/response/KR6kMKBvSHQ
+279. **경기도** | 나의 경기도 12월호 경기도 예술인을 응원해 | 1만원 상품권 | 2026-12-21 마감 | https://form.naver.com/response/IBco3SKjl3e
+280. **경기도** | 나의 경기도 12월호 짝을 맞춰라 | 1만원 상품권 | 2026-12-21 마감 | https://form.naver.com/response/CAD52jqCHrH
+281. **경기도** | 나의 경기도 12월호 이곳은 어디일까요? 사진 퍼즐 | 1만원 상품권 | 2026-12-21 마감 | https://form.naver.com/response/H3CLHPoxxim
+282. **인천광역시 도시재생지원센터** | 2026 홈페이지 이용자 만족도 조사 | 메가커피 아메리카노 (전원) | 2026-12-26 마감 | https://docs.google.com/forms/d/e/1FAIpQLSdzwkwUrIJh2NfisZKHkHhlDrXH4zSYcRmJUzfjItnSk8-xfQ/viewform
+283. **아트캠페인(소니코리아)** | Eco Quiz 11~12월 | 네이버포인트 1만원 (10명) | 2026-12-25 마감 | https://forms.cloud.microsoft/pages/responsepage.aspx?id=il3GZliRIUWi2GZJY9tI5P_jc6Gb6zBKj5kIeE7fImdUNVFTTTBTOFlRMUxDUENBTEswMDVMU0tSWC4u
+284. **이코노믹리뷰×MOA** | 1343호 당신의 OTT 취향은? | MOA 1개월 30명+아메리카노 30명 | 2026-12-22 마감 | https://form.naver.com/response/H4ImpvWfLKU
+285. **한국교통안전연구소** | TS매거진 겨울호 오늘도 무사고 안전수칙 퀴즈 | TS 여행용 파우치 | 2026-12-31 마감 | https://forms.gle/yDAiMHbCshFxU3416
+286. **김포시** | 2026년 김포시 10대 뉴스 투표 | 파리바게뜨 카페모카 롤케익 (20명) | 2026-12-23 마감 | https://form.naver.com/response/EhL9JuF0eCm
+287. **금강유역환경청** | 제8차 미세먼지 계절관리제 OX 퀴즈 | 50명 | 2026-12-31 23:30 마감 | https://form.naver.com/response/KPqpaDxf2V5
+288. **aT 식생활교실** | 홈페이지 리뉴얼 기념 FLTI 식생활 유형 진단 | 신세계상품권 1만원 (300명) | 2026-12-23 마감 | https://formlow.com/bridge/?key=fw_233f36b67ecb1ef75d1ec769879ad114&gp=134
+289. **한국효문화진흥원** | 한효진 유튜브 채널 방문 및 추천 이벤트 | GS편의점 1만원 (30명) | 2026-12-20 마감 | https://form.naver.com/response/GveQ8o7P0VU
+290. **영화진흥위원회** | 12월 SNS 이벤트 2026년 올해의 영진위 | 투썸 아메리카노 L (20명) | 2026-12-21 마감 | https://form.naver.com/response/9czUxETS2LH
+291. **인천시사회서비스원** | 2027년, 기대할게! | 메가커피 5천원 (10명) | 2026-12-22 마감 | https://form.naver.com/response/JBpv0vlXvd6
+292. **광주광역시 북구** | 2026년도 광주특별시 북구 SNS채널 만족도 조사 | GS 상품권 1만원·5천원 (220명) | 2026-12-20 마감 | https://form.naver.com/response/4CHXW3cnCju
